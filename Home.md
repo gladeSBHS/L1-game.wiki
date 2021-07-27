@@ -8,9 +8,10 @@ ill need a player speed var, a enemy speed var and a wasd control function
 
 var
 playerXpos = num
+playerYpos = num
 playerspeed
 enemyspeed
-
+playersize
 function
 playermove
 enemymove
