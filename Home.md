@@ -6,8 +6,8 @@ the keys that are used are the w a s d
 
 ill need a player speed var, a enemy speed var and a wasd control function 
 
-playerXpos 
-playerYpos
+playerXpos = num
+playerYpos = num
 playerXspeed
 playerYspeed
 enemyXpos
