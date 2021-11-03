@@ -1,6 +1,6 @@
 Im making a road crossing game.
 
-you win the game by crossing the road and you lose by getting hit by a car or a truck.
+you cant win the game you just keep surviving as long as you can you lose when you get hit by a enemy
 
 the keys that are used are the arrow keys
 
