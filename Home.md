@@ -20,6 +20,11 @@ if keypressed == true
 colorRect()
 
 Variables:
-difficulty,pass,canvas,canvasContext,enemyCount,username
+difficulty,pass,canvas,canvasContext,enemyCount,username,score,deaths,SIZE,playerXpos,playerYpos,playerXspeed,playerYspeed, rightKeyPressed,leftKeyPressed,upKeyPressed,downKeyPressed,enemies,starting.GameRun,ENEMY_SIZE,enemyYspeed,enemyXspeed,enemyXpos,enemyYpos
 
+Constants:
+LEFT_KEY,RIGHT_KEY,UP_KEY,DOWN_KEY
+
+Arrays:
+enemies
 
