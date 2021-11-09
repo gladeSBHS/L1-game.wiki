@@ -39,3 +39,7 @@ Then change playerXpos by playerXspeed
 // same applies for vertrical movement by playerYpos and player Yspeed changes needed 
 enemymove
 //forEach loop through enemies array moving changing x and y pos // if enemy is out of right side of the canvas then move to the left side of the canvas
+makeEnemys
+//gets all enemy variables
+// create enemy object that holds variables 
+// push enemy object into enemies array 
