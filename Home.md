@@ -6,8 +6,8 @@ the keys that are used are the arrow keys
 
 ill need a player speed var, a enemy speed var and a wasd control function 
 
-playerXpos = num
-playerYpos = num
+playerXpos
+playerYpos
 playerXspeed
 playerYspeed
 enemyXpos
@@ -16,7 +16,7 @@ enemySize
 enemyXspeed 
 enemyYspeed
 PLAYER_SIZE
-if keypressed == true
+keypressed
 colorRect()
 
 Variables:
@@ -28,3 +28,14 @@ LEFT_KEY,RIGHT_KEY,UP_KEY,DOWN_KEY
 Arrays:
 enemies
 
+Functions: 
+mainloop 
+//runs game 60times per second
+drawEnemies 
+//forEach loop through enemies array and draw using colorRect function 
+playerMove 
+// if keypressed == true (eg left_key) 
+Then change playerXpos by playerXspeed 
+// same applies for vertrical movement by playerYpos and player Yspeed changes needed 
+enemymove
+//forEach loop through enemies array moving changing x and y pos // if enemy is out of right side of the canvas then move to the left side of the canvas
