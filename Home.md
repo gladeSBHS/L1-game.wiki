@@ -45,7 +45,8 @@ makeEnemys
 // push enemy object into enemies array 
 colorRect
 // draws rectangle gets x,y,w,h, color  
-
+colorText 
+// draws text gets msg, x, y, font, color
 evaluation:
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
 Aesthetics = ensuring that the program looks simple and easy to understand in all cases.
